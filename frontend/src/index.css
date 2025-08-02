@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+a.active hr{
+  display: block;
+}
+
+@media (max-width:640px){
+  a.active{
+    background-color: hsl(30, 33%, 1%);
+    color: rgb(238, 244, 240);
+  }
+}
